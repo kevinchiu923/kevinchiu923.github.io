@@ -8,7 +8,6 @@ nav:
   items:
     Archives: /archives
     Connections: /connections
-    Projects: /projects
     About: /about
     GitHub: https://github.com/kevinchiu923
     LinkedIn: https://www.linkedin.com/in/yen-ming-kevin-chiu/
@@ -23,12 +22,8 @@ footer:
     Blog: /
     Archives: /archives
     Search: /search
-    Projects: /projects
     About: /about
     RSS: /atom.xml
-  Projects:
-    # Hexo Theme Cupertino: https://github.com/MrWillCom/hexo-theme-cupertino
-    # RSA CLI: https://github.com/MrWillCom/rsa-cli
   Me:
     GitHub: https://github.com/kevinchiu923
     LinkedIn: https://www.linkedin.com/in/yen-ming-kevin-chiu/

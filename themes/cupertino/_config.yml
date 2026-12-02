@@ -68,7 +68,6 @@ nav:
     # these items will display as a link
     Archives: /archives
     Connections: /connections
-    Projects: /projects
     About: /about
     # these will be automatically be an icon
     GitHub: https://github.com/kevinchiu923
@@ -90,18 +89,9 @@ footer:
     Categories: /categories
     Search: /search
     Connections: /connections
-    Projects: /projects
     Resume: /resume
     About: /about
     RSS: /atom.xml
-  # also the title
-  Projects:
-    # the items
-    # RSA CLI: https://github.com/MrWillCom/rsa-cli
-    # Hexo Theme Cupertino: https://github.com/MrWillCom/hexo-theme-cupertino
-    # A Calendar: https://github.com/MrWillCom/a-calendar
-    # Auto Mirroring Bucket: https://github.com/MrWillCom/auto-mirroring-bucket
-  # the title
   Me:
     # items
     GitHub: https://github.com/kevinchiu923
