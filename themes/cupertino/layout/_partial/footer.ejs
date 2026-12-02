@@ -1,36 +1,46 @@
-<footer>
-    <div class="inner">
-        <div class="links">
-            <% for (const i in theme.footer) { %>
-            <div class="group">
-                <h2 class="title"><%= i %></h2>
-                <% for (const n in theme.footer[i]) { %>
-                <a href="<%- theme.footer[i][n] %>" class="item"><%= n %></a>
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-top">
+            <div class="footer-intro">
+                <a class="footer-brand" href="<%= url_for('/') %>"><%= theme.nav.title || config.title %></a>
+                <% if (theme.footer_description) { %>
+                <p class="footer-description"><%= theme.footer_description %></p>
                 <% } %>
+            </div>
+            <div class="footer-links" role="navigation" aria-label="Footer">
+                <% for (const group in theme.footer) { %>
+                <div class="footer-group">
+                    <h2 class="footer-heading"><%= group %></h2>
+                    <ul class="footer-list">
+                        <% for (const label in theme.footer[group]) { %>
+                        <li><a href="<%= url_for(theme.footer[group][label]) %>"><%= label %></a></li>
+                        <% } %>
+                    </ul>
+                </div>
+                <% } %>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-credits">
+                <span>&copy; <%= date(new Date(), 'YYYY') %> <%= config.author || config.title %></span>
+                <span><%- __('powered_by', '<a href="https://hexo.io/" target="_blank" rel="noopener noreferrer">Hexo</a>') %></span>
+            </div>
+            <% if (theme.show_color_scheme_toggle) { %>
+            <div class="footer-appearance">
+                <span class="footer-appearance-label" id="footer-appearance-label">Appearance</span>
+                <div class="color-scheme-toggle" role="radiogroup" aria-labelledby="footer-appearance-label" id="theme-color-scheme-toggle">
+                    <% for (const [value, label] of [['light', 'Light'], ['dark', 'Dark'], ['auto', 'Auto']]) { %>
+                    <label>
+                        <input type="radio" name="color-scheme" value="<%= value %>"<% if (theme.color_scheme === value) { %> checked<% } %>>
+                        <span><%= label %></span>
+                    </label>
+                    <% } %>
+                </div>
             </div>
             <% } %>
         </div>
-        <span>&copy; <%= date(new Date(), 'YYYY') %> <%= config.author || config.title %><br><%- __('powered_by', '<a href="http://hexo.io/" target="_blank">Hexo</a>') %> </span>
         <% if (theme.footer_extra_description) { %>
-        <br>
-        <span class="footer-extra-description"><%- theme.footer_extra_description %></span>
+        <div class="footer-extra-description"><%- theme.footer_extra_description %></div>
         <% } %>
-        <% if (theme.show_color_scheme_toggle) { %>
-            <br>
-            <div class="color-scheme-toggle" role="radiogroup" id="theme-color-scheme-toggle">
-                <label>
-                    <input type="radio" value="light">
-                    <span>Light</span>
-                </label>
-                <label>
-                    <input type="radio" value="dark">
-                    <span>Dark</span>
-                </label>
-                <label>
-                    <input type="radio" value="auto">
-                    <span>Auto</span>
-                </label>
-            </div>
-        <% }%>
     </div>
 </footer>

@@ -17,16 +17,19 @@ nav:
     Search: /search
 
 # ====== Footer ======
+footer_description: Notes on cybersecurity, AI governance, and digital forensics.
 footer:
-  Blog:
-    Blog: /
-    Archives: /archives
-    Search: /search
-    About: /about
-    RSS: /atom.xml
-  Me:
-    GitHub: https://github.com/kevinchiu923
+  Explore:
+    Latest articles: /
+    Archives: /archives/
+    Categories: /categories/
+    RSS feed: /atom.xml
+  Connect:
+    About: /about/
     LinkedIn: https://www.linkedin.com/in/yen-ming-kevin-chiu/
+    GitHub: https://github.com/kevinchiu923
+    Email: mailto:kevinchiu923@gmail.com
+
 # footer_extra_description: [extra-description]
 
 # ====== License ======
@@ -34,7 +37,7 @@ license: CC BY-NC 4.0
 license_link: https://creativecommons.org/licenses/by-nc/4.0/
 
 # ====== Color Scheme ======
-color_scheme: [light/dark/auto]
+color_scheme: auto
 show_color_scheme_toggle: true
 
 # ====== TOC ======

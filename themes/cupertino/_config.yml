@@ -80,26 +80,15 @@ nav:
 
 # footer items
 footer:
-  # the title
-  Blog:
-    # the items after the title, display as links
-    Blog: /
-    Archives: /archives
-    Tags: /tags
-    Categories: /categories
-    Search: /search
-    Connections: /connections
-    Resume: /resume
-    About: /about
-    RSS: /atom.xml
-  Me:
-    # items
-    GitHub: https://github.com/kevinchiu923
-    # CodePen: https://codepen.io/mrwillcom
-    # Patreon: https://www.patreon.com/MrWillCom
-    # Mastodon: https://noc.social/@MrWillCom
-    # Discord: https://discord.gg/UKuFDjcfY8
+  Explore:
+    Latest articles: /
+    Archives: /archives/
+    Categories: /categories/
+    RSS feed: /atom.xml
+  Connect:
+    About: /about/
     LinkedIn: https://www.linkedin.com/in/yen-ming-kevin-chiu/
+    GitHub: https://github.com/kevinchiu923
     Email: mailto:kevinchiu923@gmail.com
 
 # footer extra description
